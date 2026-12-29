@@ -1,17 +1,17 @@
 # CuratorFix by ElCastaVal — Política de privacidad / Privacy Policy
 
-Última actualización / Last updated: 26 de diciembre de 2026 / December 26, 2026
+Última actualización / Last updated: 28 de diciembre de 2026 / December 28, 2026
 
 ## Español
 
-CuratorFix by ElCastaVal es una extensión gratuita para administradores de Mentores de Steam. Su única finalidad es ayudar a crear, actualizar y gestionar reseñas desde las páginas de administración de reseñas de Steam.
+CuratorFix by ElCastaVal es una extensión gratuita para administradores de Mentores de Steam. Su única finalidad es ayudar a crear, actualizar, programar y gestionar reseñas de Mentores de Steam.
 
 ### Datos que maneja
 
-- La extensión lee y modifica contenido de las páginas de administración de reseñas de Steam donde se ejecuta: por ejemplo, el identificador del Mentor, reseñas existentes, textos y enlaces de reseñas, tipos de reseña y opciones de divulgación.
-- Cuando el usuario crea, actualiza, carga, restaura, cambia el tipo o borra reseñas, esos datos se envían únicamente a Steam, usando la sesión de Steam ya iniciada en el navegador.
-- Los ajustes, borradores del formulario y de la cola, historial reciente, estadísticas del Mentor y el último respaldo interno de borrado se guardan localmente en el navegador del usuario.
-- Los respaldos JSON se descargan al dispositivo del usuario cuando este lo solicita. La restauración lee el archivo JSON que el usuario selecciona.
+- La extensión lee y modifica contenido de las páginas de administración de reseñas de Steam donde se ejecuta: por ejemplo, el identificador del Mentor, reseñas existentes, textos y enlaces de reseñas, tipos de reseña y opciones de divulgación. En páginas de juegos de Steam solo muestra la insignia configurable Sin reseña/Reseñado del Mentor administrado.
+- Cuando el usuario crea, actualiza, programa, carga, restaura, cambia el tipo o borra reseñas, esos datos se envían únicamente a Steam, usando la sesión de Steam ya iniciada en el navegador.
+- Los ajustes, borradores, cola, reseñas programadas, plantillas, historial reciente, estadísticas del Mentor y el último respaldo interno de borrado se guardan localmente en el navegador del usuario.
+- Los respaldos y exportaciones CSV o JSON se descargan al dispositivo del usuario cuando este lo solicita. La restauración y la importación CSV o Excel leen el archivo que el usuario selecciona.
 
 ### Datos que no recopila
 
@@ -33,14 +33,14 @@ CuratorFix no es una herramienta oficial de Steam ni de Valve.
 
 ## English
 
-CuratorFix by ElCastaVal is a free extension for Steam Curator administrators. Its single purpose is to help create, update and manage reviews from Steam's Curator review administration pages.
+CuratorFix by ElCastaVal is a free extension for Steam Curator administrators. Its single purpose is to help create, update, schedule and manage Steam Curator reviews.
 
 ### Data it handles
 
-- The extension reads and modifies content on the Steam Curator review administration pages where it runs: for example, the Curator identifier, existing reviews, review text and links, review types and disclosure options.
-- When the user creates, updates, loads, restores, changes the type of, or deletes reviews, that data is sent only to Steam, using the Steam session already signed in to the browser.
-- Settings, form and queue drafts, recent history, Curator statistics and the last internal deletion backup are stored locally in the user's browser.
-- JSON backups are downloaded to the user's device when requested. Restore reads the JSON file selected by the user.
+- The extension reads and modifies content on the Steam Curator review administration pages where it runs: for example, the Curator identifier, existing reviews, review text and links, review types and disclosure options. On Steam game pages it only shows the configurable No review/Reviewed badge for the administered Curator.
+- When the user creates, updates, schedules, loads, restores, changes the type of, or deletes reviews, that data is sent only to Steam, using the Steam session already signed in to the browser.
+- Settings, drafts, queue, scheduled reviews, templates, recent history, Curator statistics and the last internal deletion backup are stored locally in the user's browser.
+- Backups and CSV or JSON exports are downloaded to the user's device when requested. Restore and CSV or Excel import read the file selected by the user.
 
 ### Data it does not collect
 
